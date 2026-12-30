@@ -14,7 +14,7 @@ I build web and mobile applications across compliance, mortgage, AI and educatio
 
 **Cloud and CI/CD:** Azure, Azure DevOps, GitHub Actions, Docker
 
-**AI:** OpenAI API, Claude Code, Cursor
+**AI:** Claude, Claude Code, Cursor, OpenAI API
 
 **Certification:** [Claude Certified Architect, Foundations](https://www.credly.com/badges/4a13b9df-f599-4d81-b68f-c850e0b6f242)
 
